@@ -94,21 +94,17 @@
     .steps p{margin:0;color:var(--muted);font-size:14px}
     .about{color:var(--muted);margin-top:18px}
     .about a{color:var(--blue);font-weight:700;text-decoration:none}
-    .contact-box{padding:32px;border-radius:var(--radius);background:var(--navy);color:#fff;display:grid;gap:20px;grid-template-columns:1fr 1fr;align-items:start}
+    .contact-box{padding:32px;border-radius:var(--radius);background:var(--navy);color:#fff;max-width:680px}
     .contact-box h2{margin-bottom:8px;color:#fff}
-    .contact-box p{color:#c8d4eb;font-size:14.5px;margin:0 0 14px}
+    .contact-box p{color:#c8d4eb;font-size:14.5px;margin:0 0 18px}
     .contact-links{display:flex;flex-wrap:wrap;gap:10px}
-    .contact-form{display:grid;gap:12px}
-    .contact-form input,.contact-form textarea{width:100%;padding:12px 14px;border-radius:10px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:#fff;font:400 15px var(--sans)}
-    .contact-form input::placeholder,.contact-form textarea::placeholder{color:#a9b8d6}
-    .contact-form input:focus,.contact-form textarea:focus{outline:2px solid #84adff;outline-offset:1px}
-    .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-    .sent-note{grid-column:1/-1;background:rgba(132,173,255,.18);border:1px solid rgba(132,173,255,.4);border-radius:10px;padding:12px 14px;color:#fff!important;margin:0!important}
+    .contact-email{margin:14px 0 0;font-size:13.5px;color:#b4c3df}
+    .contact-email a{color:#fff;text-decoration:underline;text-underline-offset:3px}
     footer{padding:28px 0 40px;color:var(--muted);font-size:13px}
     .footer-inner{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;border-top:1px solid var(--line);padding-top:20px}
     .footer-inner a{text-decoration:none;color:var(--muted);margin-right:14px}
     .footer-inner a:hover{color:var(--blue)}
-    @media (max-width:780px){.hero-grid{grid-template-columns:1fr}.frame{width:170px;height:170px;order:-1}.contact-box{grid-template-columns:1fr}}
+    @media (max-width:780px){.hero-grid{grid-template-columns:1fr}.frame{width:170px;height:170px;order:-1}}
     @media (max-width:520px){.nav-links a:not(.nav-cta){display:none}.hero{padding:44px 0}}
   </style>
 </head>
@@ -166,7 +162,7 @@
       <div class="kicker">How I work</div>
       <h2>Simple and clear.</h2>
       <ol class="steps">
-        <li><h3>Tell me the task</h3><p>Send a message or use the form. Say what you need and by when.</p></li>
+        <li><h3>Tell me the task</h3><p>Send a message on WhatsApp or email. Say what you need and by when.</p></li>
         <li><h3>I do the work</h3><p>I agree the plan and price first, then keep you updated.</p></li>
         <li><h3>You review</h3><p>I fix what needs fixing. Your files and details stay private.</p></li>
       </ol>
@@ -174,29 +170,14 @@
 
     <section id="contact">
       <div class="contact-box">
-        <div>
-          <div class="kicker" style="color:#96baff">Contact</div>
-          <h2>Need a remote VA?</h2>
-          <p>Tell me what you need. I will reply with a plan and a price.</p>
-          <div class="contact-links">
-            <a class="btn btn-outline" href="https://wa.me/254711552210" target="_blank" rel="noopener noreferrer">WhatsApp</a>
-            <a class="btn btn-outline" href="mailto:paulkimani363@gmail.com">Email me</a>
-          </div>
+        <div class="kicker" style="color:#96baff">Contact</div>
+        <h2>Need a remote VA?</h2>
+        <p>Tell me what you need. I will reply with a plan and a price.</p>
+        <div class="contact-links">
+          <a class="btn btn-primary" href="https://wa.me/254711552210" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
+          <a class="btn btn-outline" href="mailto:paulkimani363@gmail.com">Send an email</a>
         </div>
-        <form class="contact-form" action="https://formsubmit.co/paulkimani363@gmail.com" method="POST">
-          <input type="hidden" name="_subject" value="New message from my website">
-          <input type="hidden" name="_captcha" value="false">
-          <input type="hidden" name="_next" value="https://paulwanjiku-hub.github.io/?sent=1#contact">
-          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
-          <label class="sr-only" for="f-name">Your name</label>
-          <input id="f-name" name="name" type="text" placeholder="Your name" required>
-          <label class="sr-only" for="f-email">Your email</label>
-          <input id="f-email" name="email" type="email" placeholder="Your email" required>
-          <label class="sr-only" for="f-msg">What do you need?</label>
-          <textarea id="f-msg" name="message" rows="4" placeholder="What do you need help with?" required></textarea>
-          <button class="btn btn-primary" type="submit">Send message</button>
-        </form>
-        <p id="sent-note" class="sent-note" hidden>Thank you! Your message was sent. I will reply soon.</p>
+        <p class="contact-email">Direct email: <a href="mailto:paulkimani363@gmail.com">paulkimani363@gmail.com</a></p>
       </div>
     </section>
   </main>
@@ -210,7 +191,6 @@
 
   <script>
     document.getElementById("year").textContent = new Date().getFullYear();
-    if (location.search.includes("sent=1")) document.getElementById("sent-note").hidden = false;
   </script>
 </body>
-</html>
+                                      </html>
