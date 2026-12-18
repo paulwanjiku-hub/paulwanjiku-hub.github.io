@@ -13,7 +13,7 @@ Personal portfolio website for **Paul Kimani Wanjiku**, a remote Virtual Assista
   * [AlbumForge AI](https://albumforge-ai.pages.dev/) — Solo-built web app for generating album cover art.
   * Remote Reddit marketing team leadership (1 year).
 * **How I work:** A simple 3-step process with a collapsible checklist for visitors who are still figuring out what they need.
-* **Contact:** Direct WhatsApp and email links (no third-party form handlers).
+* **Contact:** Direct email link (no third-party form handlers).
 
 ## Tech Stack
 
@@ -30,6 +30,5 @@ Personal portfolio website for **Paul Kimani Wanjiku**, a remote Virtual Assista
 
 ## Contact
 
-* **WhatsApp:** [Chat on WhatsApp](https://wa.me/254711552210)
 * **Email:** [paulkimani363@gmail.com](mailto:paulkimani363@gmail.com)
 * **Writing:** [Kasazile Blog](https://kasazile.blogspot.com/)
